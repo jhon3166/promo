@@ -1,0 +1,72 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f8ff;
+  margin: 0;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(90deg, #007bff, #00bfff);
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.navbar a {
+  background: white;
+  color: #007bff;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  margin: 0 5px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  background: #007bff;
+  color: white;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+th {
+  background: #007bff;
+  color: white;
+  padding: 12px;
+}
+
+td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.btn-guardar, .btn-editar, .btn-eliminar {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-guardar { background-color: #28a745; }
+.btn-editar { background-color: #ffc107; }
+.btn-eliminar { background-color: #dc3545; }
+
+.btn-guardar:hover { background-color: #218838; }
+.btn-editar:hover { background-color: #e0a800; }
+.btn-eliminar:hover { background-color: #c82333; }
+
+.alerta { color: #d9534f; background: #fbeaea; padding: 10px; border-radius: 5px; margin-bottom: 10px; }
+.exito { color: #28a745; background: #e7f7ea; padding: 10px; border-radius: 5px; margin-bottom: 10px; }
